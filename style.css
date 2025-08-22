@@ -51,6 +51,8 @@ nav .right a {
   align-items: center;
   padding: 30px 50px;
   margin: 50px 0;
+  /* changed */
+  /* margin-bottom: 200px; */
   margin-bottom: 100px;
   gap: 40px;
 }
@@ -348,6 +350,9 @@ nav .right a {
 @media (max-width: 960px) {
   .contact-grid {
     grid-template-columns: 1fr;
+    /* changed */
+    /* padding:5px;
+    margin:5px; */
   }
 }
 
